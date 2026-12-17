@@ -7,8 +7,7 @@
 > Since this is a distributed effort,
 > we highly welcome new contributors!
 > Feel free to browse the issue tracker,
-> and you can find us on [DJT Matrix](https://tatsumoto.neocities.org/blog/join-our-community)
-> at [#tools](https://matrix.to/#/#tools:midov.pl).
+> and you can find us on [🍔 DJT](https://tatsumoto.neocities.org/blog/join-our-community.html).
 
 Rikaitan Import allows users of the [Rikaitan](https://github.com/Ajatt-Tools/rikaitan) extension to import custom
 dictionary files. It currently supports the following formats:
